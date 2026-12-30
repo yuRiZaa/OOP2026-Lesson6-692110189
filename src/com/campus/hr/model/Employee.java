@@ -29,7 +29,7 @@ public class Employee {
     }
 
     // TODO Task 5: subclasses in other packages need this
-    private double roundBaht(double amount) {
+    protected double roundBaht(double amount) {
         return Math.round(amount * 100) / 100.0;
     }
 }
